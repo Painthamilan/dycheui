@@ -1,0 +1,24 @@
+.transition-all {
+  transition: all 0.3s ease;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.nav-link.active {
+  box-shadow: 0 4px 12px rgba(0, 210, 255, 0.3);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* For the horizontal scroll fix from earlier */
+.table-responsive::-webkit-scrollbar {
+  height: 8px;
+}
+.table-responsive::-webkit-scrollbar-thumb {
+  background: #00d2ff;
+  border-radius: 10px;
+}
